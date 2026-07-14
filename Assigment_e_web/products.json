@@ -1,0 +1,33 @@
+{
+    "Airpods": {
+        "price": "4000",
+        "img": "Imegs/51sdNdMthIL._AC_SY300_SX300_QL70_ML2_.jpg",
+        "desc": "Anker Life P3 Bluetooth Headphones "
+    },
+    "samsung Airpods": {
+        "price": "9000",
+        "img": "Imegs/61ISz5RmNtL._AC_SX466_.jpg",
+        "desc": "Samsung Galaxy Buds3"
+    },
+    
+    "iPhone 17 pro max": {
+        "price": "88000",
+        "img": "Imegs/61RuWaEMZ6L._AC_SX466_.jpg",
+        "desc": "256GB Storage,  silver Color"
+    },
+    "Asus laptop": {
+        "price": "40000",
+        "img": "Imegs/71IlIIev6LL._AC_SX679_.jpg",
+        "desc": "ASUS TUF F16 [FX607VJB-RL165W] Intel Core 5-210H /16GB DDR5 /512GB SSD/RTX 3050 6GB DDR6 /FHD+ 144Hz 16-inch/Win 11/1 Year Perfect Warranty Pro "
+    },
+    "Lenovo Laptop": {
+        "price": "50000",
+        "img": "Imegs/71jvNSQ5HGL._AC_SY300_SX300_QL70_ML2_.jpg",
+        "desc": "Lenovo Legion 5 15IRX10 Gaming Laptop Intel Core i7-13650HX, 16GB RAM 1TB SSD, RTX 5060 8GB, 15.1-inch 165Hz OLED, DOS, 2Y Premium Care - 83LY00L8ED"
+    },
+    "Samsung A 57": {
+        "price": "25000",
+        "img": "Imegs/71osmLqm8FL._AC_SY300_SX300_QL70_ML2_.jpg",
+        "desc": "Samsung Galaxy A57 5G Android Smartphone, 256GB Storage, 8GB RAM, 6x OS Upgrades, Large Display, 50MP Camera, Long Battery Life, Awesome Navy - 1 Year Warranty/Local Version"
+    }
+}
